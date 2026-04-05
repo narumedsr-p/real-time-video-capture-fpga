@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xFCF4CB5F4ED8D816",
+      "boundary_crc": "0x8B3B840210664C3C",
       "device": "xc7a35tcpg236-1",
       "gen_directory": "../../../../real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top",
       "name": "ov7670_top",
@@ -16,7 +16,9 @@
       "blk_mem_gen_0": "",
       "vga_controller_0": "",
       "ov7670_capture_0": "",
-      "image_filter_0": ""
+      "image_filter_0": "",
+      "xlconstant_0": "",
+      "xlconstant_1": ""
     },
     "ports": {
       "clk": {
@@ -80,6 +82,16 @@
             "value_src": "ip_prop"
           }
         }
+      },
+      "pwdn": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "rst_cam": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
       }
     },
     "components": {
@@ -344,6 +356,27 @@
             "right": "0"
           }
         }
+      },
+      "xlconstant_0": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "ov7670_top_xlconstant_0_0",
+        "xci_path": "ip\\ov7670_top_xlconstant_0_0\\ov7670_top_xlconstant_0_0.xci",
+        "inst_hier_path": "xlconstant_0",
+        "has_run_ip_tcl": "true",
+        "parameters": {
+          "CONST_VAL": {
+            "value": "0"
+          }
+        }
+      },
+      "xlconstant_1": {
+        "vlnv": "xilinx.com:ip:xlconstant:1.1",
+        "ip_revision": "10",
+        "xci_name": "ov7670_top_xlconstant_1_0",
+        "xci_path": "ip\\ov7670_top_xlconstant_1_0\\ov7670_top_xlconstant_1_0.xci",
+        "inst_hier_path": "xlconstant_1",
+        "has_run_ip_tcl": "true"
       }
     },
     "nets": {
@@ -476,6 +509,18 @@
         "ports": [
           "vsync_cam",
           "ov7670_capture_0/vsync"
+        ]
+      },
+      "xlconstant_0_dout": {
+        "ports": [
+          "xlconstant_0/dout",
+          "pwdn"
+        ]
+      },
+      "xlconstant_1_dout": {
+        "ports": [
+          "xlconstant_1/dout",
+          "rst_cam"
         ]
       }
     }

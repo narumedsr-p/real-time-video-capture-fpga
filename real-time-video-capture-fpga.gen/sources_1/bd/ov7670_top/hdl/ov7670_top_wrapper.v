@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-//Date        : Sun Apr  5 13:13:46 2026
+//Date        : Sun Apr  5 14:03:58 2026
 //Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
 //Command     : generate_target ov7670_top_wrapper.bd
 //Design      : ov7670_top_wrapper
@@ -18,7 +18,9 @@ module ov7670_top_wrapper
     hsync_vga,
     mode,
     pclk,
+    pwdn,
     rst,
+    rst_cam,
     sioc,
     siod,
     vga_rgb,
@@ -32,7 +34,9 @@ module ov7670_top_wrapper
   output hsync_vga;
   input [1:0]mode;
   input pclk;
+  output [0:0]pwdn;
   input rst;
+  output [0:0]rst_cam;
   output sioc;
   inout siod;
   output [11:0]vga_rgb;
@@ -47,7 +51,9 @@ module ov7670_top_wrapper
   wire hsync_vga;
   wire [1:0]mode;
   wire pclk;
+  wire [0:0]pwdn;
   wire rst;
+  wire [0:0]rst_cam;
   wire sioc;
   wire siod;
   wire [11:0]vga_rgb;
@@ -63,7 +69,9 @@ module ov7670_top_wrapper
         .hsync_vga(hsync_vga),
         .mode(mode),
         .pclk(pclk),
+        .pwdn(pwdn),
         .rst(rst),
+        .rst_cam(rst_cam),
         .sioc(sioc),
         .siod(siod),
         .vga_rgb(vga_rgb),

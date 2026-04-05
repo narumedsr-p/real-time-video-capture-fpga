@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-//Date        : Sun Apr  5 13:13:46 2026
+//Date        : Sun Apr  5 14:03:58 2026
 //Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
 //Command     : generate_target ov7670_top.bd
 //Design      : ov7670_top
@@ -10,7 +10,7 @@
 //--------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CORE_GENERATION_INFO = "ov7670_top,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=ov7670_top,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=6,numReposBlks=6,numNonXlnxBlks=0,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=4,numPkgbdBlks=0,bdsource=USER,da_board_cnt=2,da_clkrst_cnt=1,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "ov7670_top.hwdef" *) 
+(* CORE_GENERATION_INFO = "ov7670_top,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=ov7670_top,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=8,numReposBlks=8,numNonXlnxBlks=0,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=4,numPkgbdBlks=0,bdsource=USER,da_board_cnt=2,da_clkrst_cnt=1,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "ov7670_top.hwdef" *) 
 module ov7670_top
    (clk,
     d,
@@ -19,7 +19,9 @@ module ov7670_top
     hsync_vga,
     mode,
     pclk,
+    pwdn,
     rst,
+    rst_cam,
     sioc,
     siod,
     vga_rgb,
@@ -33,7 +35,9 @@ module ov7670_top
   output hsync_vga;
   input [1:0]mode;
   input pclk;
+  output [0:0]pwdn;
   input rst;
+  output [0:0]rst_cam;
   output sioc;
   inout siod;
   output [11:0]vga_rgb;
@@ -54,7 +58,9 @@ module ov7670_top
   wire [11:0]ov7670_capture_0_dout;
   wire ov7670_capture_0_we;
   wire pclk;
+  wire [0:0]pwdn;
   wire rst;
+  wire [0:0]rst_cam;
   wire sioc;
   wire siod;
   wire [16:0]vga_controller_0_frame_addr;
@@ -102,4 +108,8 @@ module ov7670_top
         .reset(rst),
         .vga_rgb(vga_rgb),
         .vsync(vsync_vga));
+  ov7670_top_xlconstant_0_0 xlconstant_0
+       (.dout(pwdn));
+  ov7670_top_xlconstant_1_0 xlconstant_1
+       (.dout(rst_cam));
 endmodule
