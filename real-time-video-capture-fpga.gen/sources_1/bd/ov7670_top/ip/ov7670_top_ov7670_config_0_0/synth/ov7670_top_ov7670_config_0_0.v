@@ -50,9 +50,9 @@
 // IP VLNV: xilinx.com:module_ref:ov7670_config:1.0
 // IP Revision: 1
 
-(* X_CORE_INFO = "ov7670_config,Vivado 2025.1" *)
+(* X_CORE_INFO = "ov7670_config,Vivado 2025.2" *)
 (* CHECK_LICENSE_TYPE = "ov7670_top_ov7670_config_0_0,ov7670_config,{}" *)
-(* CORE_GENERATION_INFO = "ov7670_top_ov7670_config_0_0,ov7670_config,{x_ipProduct=Vivado 2025.1,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=ov7670_config,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}" *)
+(* CORE_GENERATION_INFO = "ov7670_top_ov7670_config_0_0,ov7670_config,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=ov7670_config,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}" *)
 (* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module ov7670_top_ov7670_config_0_0 (
