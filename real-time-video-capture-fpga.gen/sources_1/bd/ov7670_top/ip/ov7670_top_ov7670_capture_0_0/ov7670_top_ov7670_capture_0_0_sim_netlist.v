@@ -1,11 +1,11 @@
 // Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
-// Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-// Date        : Sun Apr  5 13:14:25 2026
-// Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
+// Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+// Date        : Mon Apr  6 19:41:56 2026
+// Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim
-//               c:/Users/usEr/Desktop/real-time-video-capture-fpga/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_ov7670_capture_0_0/ov7670_top_ov7670_capture_0_0_sim_netlist.v
+//               d:/Chula/hwsyn/Project/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_ov7670_capture_0_0/ov7670_top_ov7670_capture_0_0_sim_netlist.v
 // Design      : ov7670_top_ov7670_capture_0_0
 // Purpose     : This verilog netlist is a functional simulation representation of the design and should not be modified
 //               or synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -157,7 +157,7 @@ module ov7670_top_ov7670_capture_0_0_ov7670_capture
         .D(\addr_reg[11]_i_1_n_4 ),
         .Q(addr[11]),
         .R(vsync));
-  (* ADDER_THRESHOLD = "11" *) 
+  (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \addr_reg[11]_i_1 
        (.CI(\addr_reg[7]_i_1_n_0 ),
         .CO({\addr_reg[11]_i_1_n_0 ,\addr_reg[11]_i_1_n_1 ,\addr_reg[11]_i_1_n_2 ,\addr_reg[11]_i_1_n_3 }),
@@ -189,7 +189,7 @@ module ov7670_top_ov7670_capture_0_0_ov7670_capture
         .D(\addr_reg[15]_i_1_n_4 ),
         .Q(addr[15]),
         .R(vsync));
-  (* ADDER_THRESHOLD = "11" *) 
+  (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \addr_reg[15]_i_1 
        (.CI(\addr_reg[11]_i_1_n_0 ),
         .CO({\addr_reg[15]_i_1_n_0 ,\addr_reg[15]_i_1_n_1 ,\addr_reg[15]_i_1_n_2 ,\addr_reg[15]_i_1_n_3 }),
@@ -203,7 +203,7 @@ module ov7670_top_ov7670_capture_0_0_ov7670_capture
         .D(\addr_reg[16]_i_2_n_7 ),
         .Q(addr[16]),
         .R(vsync));
-  (* ADDER_THRESHOLD = "11" *) 
+  (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \addr_reg[16]_i_2 
        (.CI(\addr_reg[15]_i_1_n_0 ),
         .CO(\NLW_addr_reg[16]_i_2_CO_UNCONNECTED [3:0]),
@@ -229,7 +229,7 @@ module ov7670_top_ov7670_capture_0_0_ov7670_capture
         .D(\addr_reg[3]_i_1_n_4 ),
         .Q(addr[3]),
         .R(vsync));
-  (* ADDER_THRESHOLD = "11" *) 
+  (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \addr_reg[3]_i_1 
        (.CI(1'b0),
         .CO({\addr_reg[3]_i_1_n_0 ,\addr_reg[3]_i_1_n_1 ,\addr_reg[3]_i_1_n_2 ,\addr_reg[3]_i_1_n_3 }),
@@ -261,7 +261,7 @@ module ov7670_top_ov7670_capture_0_0_ov7670_capture
         .D(\addr_reg[7]_i_1_n_4 ),
         .Q(addr[7]),
         .R(vsync));
-  (* ADDER_THRESHOLD = "11" *) 
+  (* ADDER_THRESHOLD = "35" *) 
   CARRY4 \addr_reg[7]_i_1 
        (.CI(\addr_reg[3]_i_1_n_0 ),
         .CO({\addr_reg[7]_i_1_n_0 ,\addr_reg[7]_i_1_n_1 ,\addr_reg[7]_i_1_n_2 ,\addr_reg[7]_i_1_n_3 }),

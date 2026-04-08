@@ -1,11 +1,11 @@
 -- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
--- Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
--- Date        : Sun Apr  5 13:14:27 2026
--- Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
+-- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+-- Date        : Mon Apr  6 19:41:58 2026
+-- Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode funcsim
---               c:/Users/usEr/Desktop/real-time-video-capture-fpga/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_ov7670_config_0_0/ov7670_top_ov7670_config_0_0_sim_netlist.vhdl
+--               d:/Chula/hwsyn/Project/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_ov7670_config_0_0/ov7670_top_ov7670_config_0_0_sim_netlist.vhdl
 -- Design      : ov7670_top_ov7670_config_0_0
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -61,7 +61,7 @@ architecture STRUCTURE of ov7670_top_ov7670_config_0_0_ov7670_config_master is
   signal \FSM_onehot_state_reg_n_0_[3]\ : STD_LOGIC;
   signal \^q\ : STD_LOGIC_VECTOR ( 0 to 0 );
   signal \^config_done\ : STD_LOGIC;
-  signal delay_cnt : STD_LOGIC;
+  signal delay_cnt : STD_LOGIC_VECTOR ( 0 to 0 );
   signal \delay_cnt0_carry__0_n_0\ : STD_LOGIC;
   signal \delay_cnt0_carry__0_n_1\ : STD_LOGIC;
   signal \delay_cnt0_carry__0_n_2\ : STD_LOGIC;
@@ -712,7 +712,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
       I0 => \rom_addr[7]_i_1_n_0\,
       I1 => \FSM_onehot_state[3]_i_3_n_0\,
       I2 => \FSM_onehot_state_reg_n_0_[0]\,
-      O => delay_cnt
+      O => delay_cnt(0)
     );
 \delay_cnt[19]_i_2\: unisim.vcomponents.LUT4
     generic map(
@@ -819,7 +819,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[0]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[0]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[0]\
@@ -827,7 +827,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[10]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[10]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[10]\
@@ -835,7 +835,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[11]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[11]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[11]\
@@ -843,7 +843,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[12]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[12]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[12]\
@@ -851,7 +851,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[13]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[13]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[13]\
@@ -859,7 +859,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[14]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[14]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[14]\
@@ -867,7 +867,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[15]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[15]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[15]\
@@ -875,7 +875,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[16]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[16]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[16]\
@@ -883,7 +883,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[17]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[17]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[17]\
@@ -891,7 +891,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[18]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[18]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[18]\
@@ -899,7 +899,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[19]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[19]_i_2_n_0\,
       Q => \delay_cnt_reg_n_0_[19]\
@@ -907,7 +907,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[1]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[1]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[1]\
@@ -915,7 +915,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[2]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[2]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[2]\
@@ -923,7 +923,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[3]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[3]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[3]\
@@ -931,7 +931,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[4]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[4]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[4]\
@@ -939,7 +939,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[5]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[5]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[5]\
@@ -947,7 +947,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[6]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[6]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[6]\
@@ -955,7 +955,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[7]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[7]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[7]\
@@ -963,7 +963,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[8]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[8]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[8]\
@@ -971,7 +971,7 @@ delay_cnt0_carry: unisim.vcomponents.CARRY4
 \delay_cnt_reg[9]\: unisim.vcomponents.FDCE
      port map (
       C => clk,
-      CE => delay_cnt,
+      CE => delay_cnt(0),
       CLR => reset,
       D => \delay_cnt[9]_i_1_n_0\,
       Q => \delay_cnt_reg_n_0_[9]\

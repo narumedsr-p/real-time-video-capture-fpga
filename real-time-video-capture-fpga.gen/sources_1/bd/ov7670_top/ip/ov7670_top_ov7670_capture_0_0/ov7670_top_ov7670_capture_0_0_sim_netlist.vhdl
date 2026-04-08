@@ -1,11 +1,11 @@
 -- Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
--- Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
--- Date        : Sun Apr  5 13:14:25 2026
--- Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
+-- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+-- Date        : Mon Apr  6 19:41:56 2026
+-- Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode funcsim
---               c:/Users/usEr/Desktop/real-time-video-capture-fpga/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_ov7670_capture_0_0/ov7670_top_ov7670_capture_0_0_sim_netlist.vhdl
+--               d:/Chula/hwsyn/Project/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_ov7670_capture_0_0/ov7670_top_ov7670_capture_0_0_sim_netlist.vhdl
 -- Design      : ov7670_top_ov7670_capture_0_0
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
@@ -79,11 +79,11 @@ architecture STRUCTURE of ov7670_top_ov7670_capture_0_0_ov7670_capture is
   signal \NLW_addr_reg[16]_i_2_CO_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 0 );
   signal \NLW_addr_reg[16]_i_2_O_UNCONNECTED\ : STD_LOGIC_VECTOR ( 3 downto 1 );
   attribute ADDER_THRESHOLD : integer;
-  attribute ADDER_THRESHOLD of \addr_reg[11]_i_1\ : label is 11;
-  attribute ADDER_THRESHOLD of \addr_reg[15]_i_1\ : label is 11;
-  attribute ADDER_THRESHOLD of \addr_reg[16]_i_2\ : label is 11;
-  attribute ADDER_THRESHOLD of \addr_reg[3]_i_1\ : label is 11;
-  attribute ADDER_THRESHOLD of \addr_reg[7]_i_1\ : label is 11;
+  attribute ADDER_THRESHOLD of \addr_reg[11]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \addr_reg[15]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \addr_reg[16]_i_2\ : label is 35;
+  attribute ADDER_THRESHOLD of \addr_reg[3]_i_1\ : label is 35;
+  attribute ADDER_THRESHOLD of \addr_reg[7]_i_1\ : label is 35;
   attribute SOFT_HLUTNM : string;
   attribute SOFT_HLUTNM of we_i_1 : label is "soft_lutpair0";
   attribute SOFT_HLUTNM of wr_hold_i_1 : label is "soft_lutpair0";

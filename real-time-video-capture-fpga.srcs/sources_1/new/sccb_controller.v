@@ -10,7 +10,7 @@ module sccb_controller (
 );
 
     parameter CLK_FREQ = 100000000; // Basys3 clk 100MHz
-    parameter SCCB_FREQ = 100000; // SCCB clk 100 kHz
+    parameter SCCB_FREQ = 300000; // SCCB clk 100 kHz
     localparam COUNTER_MAX = CLK_FREQ / (SCCB_FREQ * 4); // detect time reach new quarter
 
     reg [7:0] id_shift, addr_shift, data_shift; // buffer from master
@@ -98,9 +98,9 @@ module sccb_controller (
                                     state <= ACK;
                                 end else begin
                                     bit_cnt <= bit_cnt + 1;
-                                    id_shift   <= {id_shift[6:0],   1'b0};
-                                    addr_shift <= {addr_shift[6:0], 1'b0};
-                                    data_shift <= {data_shift[6:0], 1'b0};
+                                    if (phase_cnt == 0)      id_shift   <= {id_shift[6:0],   1'b0};
+                                    else if (phase_cnt == 1) addr_shift <= {addr_shift[6:0], 1'b0};
+                                    else                     data_shift <= {data_shift[6:0], 1'b0};
                                 end
                             end
                         endcase
@@ -116,7 +116,9 @@ module sccb_controller (
                                 sioc <= 0;
                                 siod_oe <= 1;
                                 if (phase_cnt == 2) state <= STOP;
-                                else begin state <= SEND; bit_cnt <= 0; phase_cnt <= phase_cnt + 1; end
+                                else begin state <= SEND; bit_cnt <= 0; phase_cnt <= phase_cnt + 1; 
+                                quarter_cnt <= 0;
+                               end
                             end
                         endcase
                     end
