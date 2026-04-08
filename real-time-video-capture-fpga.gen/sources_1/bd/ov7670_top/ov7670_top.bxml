@@ -2,10 +2,11 @@
 <Root MajorVersion="0" MinorVersion="43">
   <CompositeFile CompositeFileTopName="ov7670_top" CanBeSetAsTop="false" CanDisplayChildGraph="true">
     <Description>Composite Fileset</Description>
-    <Generation Name="SYNTHESIS" State="GENERATED" Timestamp="1775372639"/>
-    <Generation Name="SIMULATION" State="GENERATED" Timestamp="1775372639"/>
-    <Generation Name="IMPLEMENTATION" State="GENERATED" Timestamp="1775372639"/>
-    <Generation Name="HW_HANDOFF" State="GENERATED" Timestamp="1775372639"/>
+    <Generation Name="SYNTHESIS" State="GENERATED" Timestamp="1775629662"/>
+    <Generation Name="SIMULATION" State="GENERATED" Timestamp="1775629662"/>
+    <Generation Name="IMPLEMENTATION" State="GENERATED" Timestamp="1775629662"/>
+    <Generation Name="HW_HANDOFF" State="GENERATED" Timestamp="1775629662"/>
+    <Generation Name="INSTANTIATION_TEMPLATE" State="GENERATED" Timestamp="1775629662"/>
     <FileCollection Name="SOURCES" Type="SOURCES">
       <File Name="synth\ov7670_top.v" Type="Verilog">
         <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
@@ -18,6 +19,21 @@
         <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
         <Library Name="xil_defaultlib"/>
         <UsedIn Val="SIMULATION"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="ov7670_top.vho" Type="VhdlTemplate">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="ov7670_top.veo" Type="VTemplate">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
+        <ProcessingOrder Val="NORMAL"/>
+      </File>
+      <File Name="ov7670_top_sv.sveo" Type="SystemVerilogTemplate">
+        <Properties IsEditable="false" IsVisible="true" IsNetlistSimulation="false" Timestamp="0" IsTrackable="false" IsStatusTracked="false"/>
+        <Library Name="xil_defaultlib"/>
         <ProcessingOrder Val="NORMAL"/>
       </File>
       <File Name="ov7670_top_ooc.xdc" Type="XDC">

@@ -50,9 +50,9 @@
 // IP VLNV: xilinx.com:module_ref:image_filter:1.0
 // IP Revision: 1
 
-(* X_CORE_INFO = "image_filter,Vivado 2025.1" *)
+(* X_CORE_INFO = "image_filter,Vivado 2025.2" *)
 (* CHECK_LICENSE_TYPE = "ov7670_top_image_filter_0_0,image_filter,{}" *)
-(* CORE_GENERATION_INFO = "ov7670_top_image_filter_0_0,image_filter,{x_ipProduct=Vivado 2025.1,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=image_filter,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}" *)
+(* CORE_GENERATION_INFO = "ov7670_top_image_filter_0_0,image_filter,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=image_filter,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}" *)
 (* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module ov7670_top_image_filter_0_0 (

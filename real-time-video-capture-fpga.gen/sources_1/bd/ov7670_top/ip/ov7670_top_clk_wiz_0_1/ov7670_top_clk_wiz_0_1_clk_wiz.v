@@ -76,6 +76,7 @@ module ov7670_top_clk_wiz_0_1_clk_wiz
   // Input buffering
   //------------------------------------
 wire clk_in1_ov7670_top_clk_wiz_0_1;
+wire clk_in1_ov7670_top_clk_wiz_0_1_buf;
 wire clk_in2_ov7670_top_clk_wiz_0_1;
   IBUF clkin1_ibufg
    (.O (clk_in1_ov7670_top_clk_wiz_0_1),

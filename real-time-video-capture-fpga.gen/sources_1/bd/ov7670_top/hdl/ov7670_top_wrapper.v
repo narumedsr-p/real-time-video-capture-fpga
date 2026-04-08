@@ -1,9 +1,9 @@
 //Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
-//Tool Version: Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
-//Date        : Sun Apr  5 14:03:58 2026
-//Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
+//Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+//Date        : Wed Apr  8 13:27:42 2026
+//Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
 //Command     : generate_target ov7670_top_wrapper.bd
 //Design      : ov7670_top_wrapper
 //Purpose     : IP block netlist

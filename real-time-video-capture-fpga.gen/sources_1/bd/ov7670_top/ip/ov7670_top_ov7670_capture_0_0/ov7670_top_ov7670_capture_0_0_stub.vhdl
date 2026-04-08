@@ -2,10 +2,10 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Mon Apr  6 19:41:56 2026
+-- Date        : Wed Apr  8 13:08:23 2026
 -- Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode synth_stub
---               d:/Chula/hwsyn/Project/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_ov7670_capture_0_0/ov7670_top_ov7670_capture_0_0_stub.vhdl
+--               d:/Chula/hwsyn/Project/real-time-video-capture-fpga/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_ov7670_capture_0_0/ov7670_top_ov7670_capture_0_0_stub.vhdl
 -- Design      : ov7670_top_ov7670_capture_0_0
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7a35tcpg236-1
@@ -27,7 +27,7 @@ entity ov7670_top_ov7670_capture_0_0 is
   attribute CHECK_LICENSE_TYPE : string;
   attribute CHECK_LICENSE_TYPE of ov7670_top_ov7670_capture_0_0 : entity is "ov7670_top_ov7670_capture_0_0,ov7670_capture,{}";
   attribute CORE_GENERATION_INFO : string;
-  attribute CORE_GENERATION_INFO of ov7670_top_ov7670_capture_0_0 : entity is "ov7670_top_ov7670_capture_0_0,ov7670_capture,{x_ipProduct=Vivado 2025.1,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=ov7670_capture,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}";
+  attribute CORE_GENERATION_INFO of ov7670_top_ov7670_capture_0_0 : entity is "ov7670_top_ov7670_capture_0_0,ov7670_capture,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=module_ref,x_ipName=ov7670_capture,x_ipVersion=1.0,x_ipCoreRevision=1,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}";
   attribute DowngradeIPIdentifiedWarnings : string;
   attribute DowngradeIPIdentifiedWarnings of ov7670_top_ov7670_capture_0_0 : entity is "yes";
   attribute IP_DEFINITION_SOURCE : string;
@@ -40,6 +40,6 @@ architecture stub of ov7670_top_ov7670_capture_0_0 is
   attribute syn_black_box of stub : architecture is true;
   attribute black_box_pad_pin of stub : architecture is "pclk,vsync,href,d[7:0],addr[16:0],dout[11:0],we";
   attribute X_CORE_INFO : string;
-  attribute X_CORE_INFO of stub : architecture is "ov7670_capture,Vivado 2025.1";
+  attribute X_CORE_INFO of stub : architecture is "ov7670_capture,Vivado 2025.2";
 begin
 end;

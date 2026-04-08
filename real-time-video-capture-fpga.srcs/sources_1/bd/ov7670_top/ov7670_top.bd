@@ -7,7 +7,7 @@
       "name": "ov7670_top",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "Hierarchical",
-      "tool_version": "2025.1",
+      "tool_version": "2025.2",
       "validated": "true"
     },
     "design_tree": {
@@ -97,7 +97,7 @@
     "components": {
       "clk_wiz_0": {
         "vlnv": "xilinx.com:ip:clk_wiz:6.0",
-        "ip_revision": "16",
+        "ip_revision": "17",
         "xci_name": "ov7670_top_clk_wiz_0_1",
         "xci_path": "ip\\ov7670_top_clk_wiz_0_1\\ov7670_top_clk_wiz_0_1.xci",
         "inst_hier_path": "clk_wiz_0",
@@ -189,17 +189,23 @@
       },
       "blk_mem_gen_0": {
         "vlnv": "xilinx.com:ip:blk_mem_gen:8.4",
-        "ip_revision": "11",
+        "ip_revision": "12",
         "xci_name": "ov7670_top_blk_mem_gen_0_2",
         "xci_path": "ip\\ov7670_top_blk_mem_gen_0_2\\ov7670_top_blk_mem_gen_0_2.xci",
         "inst_hier_path": "blk_mem_gen_0",
         "has_run_ip_tcl": "true",
         "parameters": {
+          "Coe_File": {
+            "value": "../../../../../../image.coe"
+          },
           "Enable_A": {
             "value": "Always_Enabled"
           },
           "Enable_B": {
             "value": "Always_Enabled"
+          },
+          "Load_Init_File": {
+            "value": "true"
           },
           "Memory_Type": {
             "value": "Simple_Dual_Port_RAM"
@@ -207,10 +213,28 @@
           "Operating_Mode_A": {
             "value": "READ_FIRST"
           },
+          "Port_B_Clock": {
+            "value": "100"
+          },
+          "Port_B_Enable_Rate": {
+            "value": "100"
+          },
+          "Read_Width_B": {
+            "value": "12"
+          },
+          "Register_PortB_Output_of_Memory_Primitives": {
+            "value": "true"
+          },
+          "Use_Byte_Write_Enable": {
+            "value": "false"
+          },
           "Write_Depth_A": {
             "value": "76800"
           },
           "Write_Width_A": {
+            "value": "12"
+          },
+          "Write_Width_B": {
             "value": "12"
           },
           "use_bram_block": {
@@ -477,8 +501,8 @@
         "ports": [
           "rst",
           "clk_wiz_0/reset",
-          "vga_controller_0/reset",
-          "ov7670_config_0/reset"
+          "ov7670_config_0/reset",
+          "vga_controller_0/reset"
         ]
       },
       "vga_controller_0_frame_addr": {
@@ -509,12 +533,6 @@
         "ports": [
           "vsync_cam",
           "ov7670_capture_0/vsync"
-        ]
-      },
-      "xlconstant_0_dout": {
-        "ports": [
-          "xlconstant_0/dout",
-          "pwdn"
         ]
       },
       "xlconstant_1_dout": {

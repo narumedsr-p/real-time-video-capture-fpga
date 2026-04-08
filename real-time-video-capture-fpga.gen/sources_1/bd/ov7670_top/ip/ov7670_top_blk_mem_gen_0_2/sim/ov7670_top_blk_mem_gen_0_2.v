@@ -48,7 +48,7 @@
 
 
 // IP VLNV: xilinx.com:ip:blk_mem_gen:8.4
-// IP Revision: 11
+// IP Revision: 12
 
 `timescale 1ns/1ps
 
@@ -82,7 +82,7 @@ input wire [16 : 0] addrb;
 (* X_INTERFACE_INFO = "xilinx.com:interface:bram:1.0 BRAM_PORTB DOUT" *)
 output wire [11 : 0] doutb;
 
-  blk_mem_gen_v8_4_11 #(
+  blk_mem_gen_v8_4_12 #(
     .C_FAMILY("artix7"),
     .C_XDEVICEFAMILY("artix7"),
     .C_ELABORATION_DIR("./"),
@@ -98,8 +98,8 @@ output wire [11 : 0] doutb;
     .C_BYTE_SIZE(9),
     .C_ALGORITHM(1),
     .C_PRIM_TYPE(1),
-    .C_LOAD_INIT_FILE(0),
-    .C_INIT_FILE_NAME("no_coe_file_loaded"),
+    .C_LOAD_INIT_FILE(1),
+    .C_INIT_FILE_NAME("ov7670_top_blk_mem_gen_0_2.mif"),
     .C_INIT_FILE("NONE"),
     .C_USE_DEFAULT_DATA(0),
     .C_DEFAULT_DATA("0"),

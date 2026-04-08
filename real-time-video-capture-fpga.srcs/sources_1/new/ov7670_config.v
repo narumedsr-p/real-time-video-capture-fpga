@@ -35,7 +35,7 @@ module ov7670_config(
 
     ov7670_rom my_rom (
         .addr(rom_addr),
-        .data(rom_data)
+        .dout(rom_data)
     );
 
     ov7670_config_master my_master (

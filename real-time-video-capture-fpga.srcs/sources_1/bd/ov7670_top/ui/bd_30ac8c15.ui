@@ -1,59 +1,58 @@
 {
    "ActiveEmotionalView":"Default View",
    "Default View_ScaleFactor":"0.784205",
-   "Default View_TopLeft":"-630,-5",
+   "Default View_TopLeft":"-136,153",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
 #  -string -flagsOSRD
-preplace port port-id_clk -pg 1 -lvl 0 -x 0 -y 520 -defaultsOSRD
-preplace port port-id_sioc -pg 1 -lvl 3 -x 670 -y 820 -defaultsOSRD -bot
-preplace port port-id_siod -pg 1 -lvl 4 -x 890 -y 500 -defaultsOSRD
-preplace port port-id_pclk -pg 1 -lvl 2 -x 320 -y 70 -defaultsOSRD -top
-preplace port port-id_done -pg 1 -lvl 4 -x 890 -y 530 -defaultsOSRD
-preplace port port-id_rst -pg 1 -lvl 0 -x 0 -y 490 -defaultsOSRD
-preplace port port-id_vsync_vga -pg 1 -lvl 4 -x 890 -y 390 -defaultsOSRD
-preplace port port-id_hsync_vga -pg 1 -lvl 4 -x 890 -y 360 -defaultsOSRD
-preplace port port-id_vsync_cam -pg 1 -lvl 0 -x 0 -y 190 -defaultsOSRD
-preplace port port-id_href_cam -pg 1 -lvl 0 -x 0 -y 220 -defaultsOSRD
-preplace port port-id_xclk -pg 1 -lvl 4 -x 890 -y 580 -defaultsOSRD
-preplace portBus mode -pg 1 -lvl 0 -x 0 -y 430 -defaultsOSRD
-preplace portBus vga_rgb -pg 1 -lvl 4 -x 890 -y 420 -defaultsOSRD
-preplace portBus d -pg 1 -lvl 0 -x 0 -y 250 -defaultsOSRD
-preplace portBus pwdn -pg 1 -lvl 4 -x 890 -y 640 -defaultsOSRD
-preplace portBus rst_cam -pg 1 -lvl 4 -x 890 -y 740 -defaultsOSRD
-preplace inst clk_wiz_0 -pg 1 -lvl 2 -x 450 -y 570 -defaultsOSRD
-preplace inst ov7670_config_0 -pg 1 -lvl 3 -x 750 -y 500 -defaultsOSRD
-preplace inst blk_mem_gen_0 -pg 1 -lvl 3 -x 750 -y 230 -defaultsOSRD
-preplace inst vga_controller_0 -pg 1 -lvl 2 -x 450 -y 400 -defaultsOSRD
-preplace inst ov7670_capture_0 -pg 1 -lvl 2 -x 450 -y 210 -defaultsOSRD
+preplace port port-id_clk -pg 1 -lvl 0 -x -20 -y 520 -defaultsOSRD
+preplace port port-id_sioc -pg 1 -lvl 3 -x 730 -y 860 -defaultsOSRD -bot
+preplace port port-id_siod -pg 1 -lvl 4 -x 960 -y 500 -defaultsOSRD
+preplace port port-id_pclk -pg 1 -lvl 2 -x 350 -y 70 -defaultsOSRD -top
+preplace port port-id_done -pg 1 -lvl 4 -x 960 -y 530 -defaultsOSRD
+preplace port port-id_rst -pg 1 -lvl 0 -x -20 -y 490 -defaultsOSRD
+preplace port port-id_vsync_vga -pg 1 -lvl 4 -x 960 -y 390 -defaultsOSRD
+preplace port port-id_hsync_vga -pg 1 -lvl 4 -x 960 -y 360 -defaultsOSRD
+preplace port port-id_vsync_cam -pg 1 -lvl 0 -x -20 -y 190 -defaultsOSRD
+preplace port port-id_href_cam -pg 1 -lvl 0 -x -20 -y 220 -defaultsOSRD
+preplace port port-id_xclk -pg 1 -lvl 4 -x 960 -y 580 -defaultsOSRD
+preplace portBus mode -pg 1 -lvl 0 -x -20 -y 430 -defaultsOSRD
+preplace portBus vga_rgb -pg 1 -lvl 4 -x 960 -y 420 -defaultsOSRD
+preplace portBus d -pg 1 -lvl 0 -x -20 -y 250 -defaultsOSRD
+preplace portBus pwdn -pg 1 -lvl 4 -x 960 -y 640 -defaultsOSRD
+preplace portBus rst_cam -pg 1 -lvl 4 -x 960 -y 740 -defaultsOSRD
+preplace inst clk_wiz_0 -pg 1 -lvl 2 -x 480 -y 570 -defaultsOSRD
+preplace inst ov7670_config_0 -pg 1 -lvl 3 -x 810 -y 540 -defaultsOSRD
+preplace inst blk_mem_gen_0 -pg 1 -lvl 3 -x 810 -y 250 -defaultsOSRD
+preplace inst vga_controller_0 -pg 1 -lvl 2 -x 480 -y 400 -defaultsOSRD
+preplace inst ov7670_capture_0 -pg 1 -lvl 2 -x 480 -y 210 -defaultsOSRD
 preplace inst image_filter_0 -pg 1 -lvl 1 -x 150 -y 420 -defaultsOSRD
-preplace inst xlconstant_0 -pg 1 -lvl 3 -x 750 -y 640 -defaultsOSRD
-preplace inst xlconstant_1 -pg 1 -lvl 3 -x 750 -y 740 -defaultsOSRD
-preplace netloc clk_wiz_0_clk_out1 1 1 2 280 310 620
-preplace netloc clk_1 1 0 3 NJ 520 290 490 NJ
-preplace netloc ov7670_capture_0_addr 1 2 1 620 170n
-preplace netloc ov7670_capture_0_dout 1 2 1 N 210
-preplace netloc ov7670_capture_0_we 1 2 1 N 230
-preplace netloc ov7670_config_0_sioc 1 3 1 860 480n
-preplace netloc Net 1 3 1 NJ 500
-preplace netloc pclk_1 1 1 2 280 120 640
-preplace netloc vga_controller_0_frame_addr 1 2 1 640 270n
-preplace netloc ov7670_config_0_config_done 1 3 1 870J 520n
-preplace netloc blk_mem_gen_0_doutb 1 0 3 20 300 NJ 300 630J
+preplace inst xlconstant_0 -pg 1 -lvl 3 -x 810 -y 680 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 3 -x 810 -y 780 -defaultsOSRD
+preplace netloc Net 1 3 1 930J 500n
+preplace netloc blk_mem_gen_0_doutb 1 0 3 20 300 NJ 300 670J
+preplace netloc clk_1 1 0 3 NJ 520 310 640 660J
+preplace netloc clk_wiz_0_clk_out1 1 1 2 320 310 650
+preplace netloc clk_wiz_0_clk_out2 1 2 2 640J 620 940J
+preplace netloc d_1 1 0 2 0J 240 NJ
+preplace netloc href_cam_1 1 0 2 NJ 220 NJ
 preplace netloc image_filter_0_o_pixel 1 1 1 N 420
 preplace netloc mode_1 1 0 1 NJ 430
-preplace netloc rst_1 1 0 3 NJ 490 280 500 610J
-preplace netloc vga_controller_0_vga_rgb 1 2 2 NJ 410 860J
-preplace netloc vga_controller_0_vsync 1 2 2 NJ 390 NJ
-preplace netloc vga_controller_0_hsync 1 2 2 NJ 370 860J
-preplace netloc vsync_cam_1 1 0 2 NJ 190 280J
-preplace netloc href_cam_1 1 0 2 NJ 220 NJ
-preplace netloc d_1 1 0 2 20J 240 NJ
-preplace netloc clk_wiz_0_clk_out2 1 2 2 NJ 580 NJ
-preplace netloc xlconstant_0_dout 1 3 1 NJ 640
-preplace netloc xlconstant_1_dout 1 3 1 NJ 740
-levelinfo -pg 1 0 150 450 750 890
-pagesize -pg 1 -db -bbox -sgen -120 0 1030 890
+preplace netloc ov7670_capture_0_addr 1 2 1 N 190
+preplace netloc ov7670_capture_0_dout 1 2 1 660 210n
+preplace netloc ov7670_config_0_config_done 1 3 1 940J 530n
+preplace netloc ov7670_config_0_sioc 1 3 1 920 520n
+preplace netloc pclk_1 1 1 2 320 120 670
+preplace netloc rst_1 1 0 3 NJ 490 320 650 670J
+preplace netloc vga_controller_0_frame_addr 1 2 1 660 290n
+preplace netloc vga_controller_0_hsync 1 2 2 670J 390 930J
+preplace netloc vga_controller_0_vga_rgb 1 2 2 640J 420 NJ
+preplace netloc vga_controller_0_vsync 1 2 2 640J 400 940J
+preplace netloc vsync_cam_1 1 0 2 NJ 190 290J
+preplace netloc xlconstant_1_dout 1 3 1 940J 740n
+preplace netloc ov7670_capture_0_we 1 2 1 650 230n
+levelinfo -pg 1 -20 150 480 810 960
+pagesize -pg 1 -db -bbox -sgen -140 0 1100 930
 "
 }
 {
