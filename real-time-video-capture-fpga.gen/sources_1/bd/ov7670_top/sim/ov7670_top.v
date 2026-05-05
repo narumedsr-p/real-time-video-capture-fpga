@@ -2,8 +2,8 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-//Date        : Wed Apr  8 13:27:42 2026
-//Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
+//Date        : Wed May  6 00:23:58 2026
+//Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
 //Command     : generate_target ov7670_top.bd
 //Design      : ov7670_top
 //Purpose     : IP block netlist
@@ -71,7 +71,7 @@ module ov7670_top
   ov7670_top_blk_mem_gen_0_2 blk_mem_gen_0
        (.addra(ov7670_capture_0_addr),
         .addrb(vga_controller_0_frame_addr),
-        .clka(pclk),
+        .clka(clk),
         .clkb(clk_wiz_0_clk_out1),
         .dina(ov7670_capture_0_dout),
         .doutb(blk_mem_gen_0_doutb),
@@ -87,6 +87,7 @@ module ov7670_top
         .o_pixel(image_filter_0_o_pixel));
   ov7670_top_ov7670_capture_0_0 ov7670_capture_0
        (.addr(ov7670_capture_0_addr),
+        .clk(clk),
         .d(d),
         .dout(ov7670_capture_0_dout),
         .href(href_cam),

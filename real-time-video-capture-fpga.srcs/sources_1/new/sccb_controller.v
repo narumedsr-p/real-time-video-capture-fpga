@@ -4,32 +4,23 @@ module sccb_controller (
     input  wire start_tx,
     input  wire [7:0] reg_addr,
     input  wire [7:0] reg_data,
-    output reg  ready, // flag to tell master
+    output reg  ready, 
     output reg  sioc, 
     inout  wire siod
 );
+    parameter CLK_FREQ = 100000000; 
+    parameter SCCB_FREQ = 100000; // 100 kHz (เสถียรที่สุดสำหรับสายแพ)
+    localparam COUNTER_MAX = CLK_FREQ / (SCCB_FREQ * 4); 
 
-    parameter CLK_FREQ = 100000000; // Basys3 clk 100MHz
-    parameter SCCB_FREQ = 300000; // SCCB clk 100 kHz
-    localparam COUNTER_MAX = CLK_FREQ / (SCCB_FREQ * 4); // detect time reach new quarter
-
-    reg [7:0] id_shift, addr_shift, data_shift; // buffer from master
-    reg [2:0] state; // current state
-    reg [3:0] bit_cnt; // current bit send
+    reg [7:0] id_shift, addr_shift, data_shift; 
+    reg [2:0] state; 
+    reg [3:0] bit_cnt; 
     reg [1:0] phase_cnt;
-    // 0: Send Id address (8'h42)
-    // 1: Send Register address
-    // 2: Send Write Data
     reg [15:0] clk_cnt;
     reg [1:0] quarter_cnt;
-    // Quarter cnt
-    // 0: change siod while sioc low
-    // 1: change sioc to high
-    // 2: stable period (ov7670 read value)
-    // 3: change sioc to low
     
     reg siod_out;
-    reg siod_oe; // output enable
+    reg siod_oe; 
     assign siod = siod_oe ? siod_out : 1'bz;
 
     localparam IDLE   = 3'd0;
@@ -57,7 +48,6 @@ module sccb_controller (
 
                 case (state)
                     IDLE: begin
-                    // sioc = 1, siod = 1
                         ready <= 1;
                         sioc <= 1;
                         siod_out <= 1;
@@ -73,7 +63,6 @@ module sccb_controller (
                     end
 
                     START: begin
-                    // sioc = 1, siod = 1->0 (start)
                         case (quarter_cnt)
                             2'd0: siod_out <= 1;
                             2'd1: siod_out <= 0;
@@ -83,7 +72,6 @@ module sccb_controller (
                     end
 
                     SEND: begin
-                    // send 3 phase write transmission {id_adrr,addr_shift,data_shift} 
                         case (quarter_cnt)
                             2'd0: begin
                                 if (phase_cnt == 0)      siod_out <= id_shift[7];
@@ -107,7 +95,6 @@ module sccb_controller (
                     end
 
                     ACK: begin
-                    // check current phase
                         case (quarter_cnt)
                             2'd0: siod_oe <= 0;
                             2'd1: sioc <= 1;
@@ -124,7 +111,6 @@ module sccb_controller (
                     end
 
                     STOP: begin
-                    // sioc = 1 -> siod = 0->1 (stop)
                         case (quarter_cnt)
                             2'd0: siod_out <= 0;
                             2'd1: sioc <= 1;

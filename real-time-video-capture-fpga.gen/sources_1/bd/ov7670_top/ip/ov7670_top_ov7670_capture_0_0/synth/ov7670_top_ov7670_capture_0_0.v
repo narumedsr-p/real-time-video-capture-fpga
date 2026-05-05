@@ -56,6 +56,7 @@
 (* IP_DEFINITION_SOURCE = "module_ref" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module ov7670_top_ov7670_capture_0_0 (
+  clk,
   pclk,
   vsync,
   href,
@@ -65,6 +66,10 @@ module ov7670_top_ov7670_capture_0_0 (
   we
 );
 
+(* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 clk CLK" *)
+(* X_INTERFACE_MODE = "slave" *)
+(* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME clk, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, INSERT_VIP 0" *)
+input wire clk;
 input wire pclk;
 input wire vsync;
 input wire href;
@@ -74,6 +79,7 @@ output wire [11 : 0] dout;
 output wire we;
 
   ov7670_capture inst (
+    .clk(clk),
     .pclk(pclk),
     .vsync(vsync),
     .href(href),
