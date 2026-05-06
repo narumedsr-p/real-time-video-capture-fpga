@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-//Date        : Wed May  6 00:23:58 2026
+//Date        : Wed May  6 10:55:30 2026
 //Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
 //Command     : generate_target ov7670_top.bd
 //Design      : ov7670_top

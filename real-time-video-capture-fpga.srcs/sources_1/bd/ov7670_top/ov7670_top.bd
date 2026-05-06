@@ -424,9 +424,9 @@
         "ports": [
           "clk",
           "clk_wiz_0/clk_in1",
-          "ov7670_config_0/clk",
           "blk_mem_gen_0/clka",
-          "ov7670_capture_0/clk"
+          "ov7670_capture_0/clk",
+          "ov7670_config_0/clk"
         ]
       },
       "clk_wiz_0_clk_out1": {
