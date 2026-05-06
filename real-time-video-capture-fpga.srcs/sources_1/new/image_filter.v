@@ -1,20 +1,22 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
-// 
+// Company: Racha Hardware
+// Engineer: Narumedsr Pitayachamrat, Narongwas Benjalux, Kannawich Munsak
+//
 // Create Date: 04/05/2026 12:05:41 PM
-// Design Name: 
+// Design Name: Image-Filter
 // Module Name: image_filter
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
+// Project Name: Real-Time-Video-Capture-FPGA
+// Target Devices: Xilinx Artix-7 Basys3 
+// Tool Versions: Vivado 2025.2
+// Description: Real-time combinatorial image processing module. Intercepts 
+//              pixel data from the BRAM and applies mathematical transformations 
+//              before outputting to the VGA display controller.
 // Dependencies: 
 // 
 // Revision:
 // Revision 0.01 - File Created
+// Revision 0.02 - Release1
 // Additional Comments:
 // 
 //////////////////////////////////////////////////////////////////////////////////

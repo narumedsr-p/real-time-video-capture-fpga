@@ -1,20 +1,23 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
+// Company: Racha Hardware
+// Engineer: Narumedsr Pitayachamrat, Narongwas Benjalux, Kannawich Munsak
 // 
 // Create Date: 04/05/2026 10:56:41 AM
-// Design Name: 
+// Design Name: VGA-Controller
 // Module Name: vga_controller
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
+// Project Name: Real-Time-Video-Capture-FPGA
+// Target Devices: Xilinx Artix-7 Basys3
+// Tool Versions: Vivado 2025.2
+// Description: Display synchronization interface. Generates industry-standard 
+//              VGA timing signals (HSYNC, VSYNC) for 640x480 @ 60Hz resolution. 
+//              Calculates read addresses to fetch pixel data from BRAM and 
+//              drives the 12-bit RGB DAC outputs to the monitor.
 // Dependencies: 
 // 
 // Revision:
 // Revision 0.01 - File Created
+// Revision 0.02 - Release1
 // Additional Comments:
 // 
 //////////////////////////////////////////////////////////////////////////////////

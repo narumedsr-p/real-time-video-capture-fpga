@@ -1,20 +1,25 @@
 `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
+// Company: Racha Hardware
+// Engineer: Narumedsr Pitayachamrat, Narongwas Benjalux, Kannawich Munsak
 // 
-// Create Date: 04/05/2026 09:25:04 AM
-// Design Name: 
-// Module Name: ov7670_config
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
-// Dependencies: 
+// Create Date: 04/05/2026 10:56:41 AM
+// Design Name: OV7670-Config
+// Module Name: ov7670-config
+// Project Name: Real-Time-Video-Capture-FPGA
+// Target Devices: Xilinx Artix-7 Basys3
+// Tool Versions: Vivado 2025.2
+// Description: Top-level wrapper module for the OV7670 configuration subsystem. 
+//              It integrates the configuration ROM, the master state machine, 
+//              and the SCCB physical driver into a single cohesive unit. 
+//              This module abstracts the complexity of the I2C-like communication, 
+//              automatically executing the complete camera setup sequence upon 
+//              system reset and asserting the 'config_done' flag when finished.
+// Dependencies: ov7670_rom, sccb_controller, ov7670_config_master
 // 
 // Revision:
 // Revision 0.01 - File Created
+// Revision 0.02 - Release1
 // Additional Comments:
 // 
 //////////////////////////////////////////////////////////////////////////////////

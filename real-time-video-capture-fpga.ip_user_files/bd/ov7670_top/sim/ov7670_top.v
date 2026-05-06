@@ -2,8 +2,8 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-//Date        : Wed Apr  8 13:07:00 2026
-//Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
+//Date        : Wed May  6 10:55:30 2026
+//Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
 //Command     : generate_target ov7670_top.bd
 //Design      : ov7670_top
 //Purpose     : IP block netlist
@@ -56,8 +56,8 @@ module ov7670_top
   wire [1:0]mode;
   wire [16:0]ov7670_capture_0_addr;
   wire [11:0]ov7670_capture_0_dout;
+  wire ov7670_capture_0_we;
   wire pclk;
-  wire [0:0]pwdn;
   wire rst;
   wire [0:0]rst_cam;
   wire sioc;
@@ -71,11 +71,11 @@ module ov7670_top
   ov7670_top_blk_mem_gen_0_2 blk_mem_gen_0
        (.addra(ov7670_capture_0_addr),
         .addrb(vga_controller_0_frame_addr),
-        .clka(pclk),
+        .clka(clk),
         .clkb(clk_wiz_0_clk_out1),
         .dina(ov7670_capture_0_dout),
         .doutb(blk_mem_gen_0_doutb),
-        .wea(pwdn));
+        .wea(ov7670_capture_0_we));
   ov7670_top_clk_wiz_0_1 clk_wiz_0
        (.clk_in1(clk),
         .clk_out1(clk_wiz_0_clk_out1),
@@ -87,11 +87,13 @@ module ov7670_top
         .o_pixel(image_filter_0_o_pixel));
   ov7670_top_ov7670_capture_0_0 ov7670_capture_0
        (.addr(ov7670_capture_0_addr),
+        .clk(clk),
         .d(d),
         .dout(ov7670_capture_0_dout),
         .href(href_cam),
         .pclk(pclk),
-        .vsync(vsync_cam));
+        .vsync(vsync_cam),
+        .we(ov7670_capture_0_we));
   ov7670_top_ov7670_config_0_0 ov7670_config_0
        (.clk(clk),
         .config_done(done),
@@ -107,7 +109,7 @@ module ov7670_top
         .vga_rgb(vga_rgb),
         .vsync(vsync_vga));
   ov7670_top_xlconstant_0_0 xlconstant_0
-       (.dout(pwdn));
+       ();
   ov7670_top_xlconstant_1_0 xlconstant_1
        (.dout(rst_cam));
 endmodule

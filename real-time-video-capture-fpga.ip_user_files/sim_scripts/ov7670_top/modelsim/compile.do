@@ -12,11 +12,11 @@ vmap blk_mem_gen_v8_4_12 modelsim_lib/msim/blk_mem_gen_v8_4_12
 vmap xlconstant_v1_1_10 modelsim_lib/msim/xlconstant_v1_1_10
 
 vlog -work xpm  -incr -mfcu  -sv "+incdir+../../../../real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ipshared/a415" "+incdir+../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"D:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv" \
-"D:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
+"C:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv" \
+"C:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
 
 vcom -work xpm  -93  \
-"D:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_VCOMP.vhd" \
+"C:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_VCOMP.vhd" \
 
 vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ipshared/a415" "+incdir+../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../bd/ov7670_top/ip/ov7670_top_clk_wiz_0_1/ov7670_top_clk_wiz_0_1_clk_wiz.v" \

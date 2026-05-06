@@ -322,6 +322,10 @@
           "boundary_crc": "0x0"
         },
         "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I"
+          },
           "pclk": {
             "direction": "I"
           },
@@ -420,6 +424,8 @@
         "ports": [
           "clk",
           "clk_wiz_0/clk_in1",
+          "blk_mem_gen_0/clka",
+          "ov7670_capture_0/clk",
           "ov7670_config_0/clk"
         ]
       },
@@ -493,7 +499,6 @@
       "pclk_1": {
         "ports": [
           "pclk",
-          "blk_mem_gen_0/clka",
           "ov7670_capture_0/pclk"
         ]
       },
