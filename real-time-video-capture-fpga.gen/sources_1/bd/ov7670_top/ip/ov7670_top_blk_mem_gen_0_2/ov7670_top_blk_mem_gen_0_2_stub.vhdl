@@ -2,10 +2,10 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Tue May  5 19:20:12 2026
--- Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub
---               c:/Users/usEr/Desktop/real-time-video-capture-fpga/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_blk_mem_gen_0_2/ov7670_top_blk_mem_gen_0_2_stub.vhdl
+-- Date        : Tue May 12 13:28:17 2026
+-- Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
+-- Command     : write_vhdl -force -mode synth_stub -rename_top ov7670_top_blk_mem_gen_0_2 -prefix
+--               ov7670_top_blk_mem_gen_0_2_ ov7670_top_blk_mem_gen_0_2_stub.vhdl
 -- Design      : ov7670_top_blk_mem_gen_0_2
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7a35tcpg236-1
