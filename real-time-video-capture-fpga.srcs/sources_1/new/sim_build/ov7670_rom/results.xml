@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1778494815" />
+    <testcase name="test_ov7670_rom" classname="ov7670_rom_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\ov7670_rom_test.py" lineno="9" time="0.07099652290344238" sim_time_ns="18590.0" ratio_time="261843.80924236268" />
+  </testsuite>
+</testsuites>

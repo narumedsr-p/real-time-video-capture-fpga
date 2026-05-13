@@ -1,0 +1,9 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1778653958" />
+    <testcase name="test_ov7670_config_master_reset" classname="ov7670_config_master_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\ov7670_config_master_test.py" lineno="9" time="0.03199410438537598" sim_time_ns="10.0" ratio_time="312.5575849709001" />
+    <testcase name="test_ov7670_config_master_reset_async" classname="ov7670_config_master_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\ov7670_config_master_test.py" lineno="36" time="0.0059871673583984375" sim_time_ns="20.0" ratio_time="3340.4778591908253" />
+    <testcase name="test_ov7670_config_master_all" classname="ov7670_config_master_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\ov7670_config_master_test.py" lineno="69" time="0.03998994827270508" sim_time_ns="170.0" ratio_time="4251.068264472665" />
+    <testcase name="test_ov7670_config_master_all_sequence" classname="ov7670_config_master_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\ov7670_config_master_test.py" lineno="160" time="1841.5746099948883" sim_time_ns="83010131.0" ratio_time="45075.62742746025" />
+  </testsuite>
+</testsuites>
