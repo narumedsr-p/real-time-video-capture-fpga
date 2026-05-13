@@ -1,0 +1,215 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1110-g18392a46)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2009.vpi";
+S_000001914b27f2e0 .scope package, "$unit" "$unit" 2 1;
+ .timescale -9 -12;
+S_000001914b28c8a0 .scope module, "vga_controller" "vga_controller" 3 26;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "pix_clk";
+    .port_info 1 /INPUT 1 "reset";
+    .port_info 2 /OUTPUT 1 "hsync";
+    .port_info 3 /OUTPUT 1 "vsync";
+    .port_info 4 /OUTPUT 12 "vga_rgb";
+    .port_info 5 /OUTPUT 17 "frame_addr";
+    .port_info 6 /INPUT 12 "frame_pixel";
+P_000001914b28ca30 .param/l "H_BACK" 1 3 40, +C4<00000000000000000000000000110000>;
+P_000001914b28ca68 .param/l "H_FRONT" 1 3 38, +C4<00000000000000000000000000010000>;
+P_000001914b28caa0 .param/l "H_SYNC" 1 3 39, +C4<00000000000000000000000001100000>;
+P_000001914b28cad8 .param/l "H_TOTAL" 1 3 41, +C4<00000000000000000000001100100000>;
+P_000001914b28cb10 .param/l "H_VISIBLE" 1 3 37, +C4<00000000000000000000001010000000>;
+P_000001914b28cb48 .param/l "V_BACK" 1 3 52, +C4<00000000000000000000000000100001>;
+P_000001914b28cb80 .param/l "V_FRONT" 1 3 50, +C4<00000000000000000000000000001010>;
+P_000001914b28cbb8 .param/l "V_SYNC" 1 3 51, +C4<00000000000000000000000000000010>;
+P_000001914b28cbf0 .param/l "V_TOTAL" 1 3 53, +C4<00000000000000000000001000001101>;
+P_000001914b28cc28 .param/l "V_VISIBLE" 1 3 49, +C4<00000000000000000000000111100000>;
+L_000001914b274c30 .functor AND 1, L_000001914b2e2220, L_000001914b2e1be0, C4<1>, C4<1>;
+L_000001914b2e38d0 .functor BUFT 1, C4<00000000101000000>, C4<0>, C4<0>, C4<0>;
+v000001914b277ad0_0 .net/2u *"_ivl_10", 16 0, L_000001914b2e38d0;  1 drivers
+v000001914b277df0_0 .net *"_ivl_13", 16 0, L_000001914b2e29a0;  1 drivers
+v000001914b2787f0_0 .net *"_ivl_14", 16 0, L_000001914b2e1fa0;  1 drivers
+L_000001914b2e3918 .functor BUFT 1, C4<00000000>, C4<0>, C4<0>, C4<0>;
+v000001914b277b70_0 .net *"_ivl_17", 7 0, L_000001914b2e3918;  1 drivers
+v000001914b277c10_0 .net *"_ivl_20", 31 0, L_000001914b2e2c20;  1 drivers
+L_000001914b2e3960 .functor BUFT 1, C4<0000000000000000000000>, C4<0>, C4<0>, C4<0>;
+v000001914b277fd0_0 .net *"_ivl_23", 21 0, L_000001914b2e3960;  1 drivers
+L_000001914b2e39a8 .functor BUFT 1, C4<00000000000000000000001010000000>, C4<0>, C4<0>, C4<0>;
+v000001914b2784d0_0 .net/2u *"_ivl_24", 31 0, L_000001914b2e39a8;  1 drivers
+v000001914b277cb0_0 .net *"_ivl_26", 0 0, L_000001914b2e2220;  1 drivers
+v000001914b277e90_0 .net *"_ivl_28", 31 0, L_000001914b2e1960;  1 drivers
+v000001914b277f30_0 .net *"_ivl_3", 8 0, L_000001914b2e2ea0;  1 drivers
+L_000001914b2e39f0 .functor BUFT 1, C4<0000000000000000000000>, C4<0>, C4<0>, C4<0>;
+v000001914b278070_0 .net *"_ivl_31", 21 0, L_000001914b2e39f0;  1 drivers
+L_000001914b2e3a38 .functor BUFT 1, C4<00000000000000000000000111100000>, C4<0>, C4<0>, C4<0>;
+v000001914b278570_0 .net/2u *"_ivl_32", 31 0, L_000001914b2e3a38;  1 drivers
+v000001914b2786b0_0 .net *"_ivl_34", 0 0, L_000001914b2e1be0;  1 drivers
+v000001914b278610_0 .net *"_ivl_43", 0 0, L_000001914b2e27c0;  1 drivers
+L_000001914b2e3a80 .functor BUFT 1, C4<000000000000>, C4<0>, C4<0>, C4<0>;
+v000001914b2e1f00_0 .net/2u *"_ivl_44", 11 0, L_000001914b2e3a80;  1 drivers
+v000001914b2e3620_0 .net *"_ivl_6", 16 0, L_000001914b2e18c0;  1 drivers
+L_000001914b2e3888 .functor BUFT 1, C4<000000000>, C4<0>, C4<0>, C4<0>;
+v000001914b2e2860_0 .net *"_ivl_9", 8 0, L_000001914b2e3888;  1 drivers
+v000001914b2e2f40_0 .net "frame_addr", 16 0, L_000001914b2e2fe0;  1 drivers
+o000001914b2902c8 .functor BUFZ 12, C4<zzzzzzzzzzzz>; HiZ drive
+v000001914b2e2a40_0 .net "frame_pixel", 11 0, o000001914b2902c8;  0 drivers
+v000001914b2e2ae0_0 .var "h_cnt", 9 0;
+v000001914b2e1b40_0 .net "hsync", 0 0, L_000001914b2e22c0;  1 drivers
+v000001914b2e2720_0 .var "hsync_delay", 1 0;
+v000001914b2e36c0_0 .net "logic_x", 8 0, L_000001914b2e3120;  1 drivers
+v000001914b2e2e00_0 .net "logic_y", 7 0, L_000001914b2e1a00;  1 drivers
+o000001914b2903e8 .functor BUFZ 1, C4<z>; HiZ drive
+v000001914b2e1d20_0 .net "pix_clk", 0 0, o000001914b2903e8;  0 drivers
+o000001914b290418 .functor BUFZ 1, C4<z>; HiZ drive
+v000001914b2e34e0_0 .net "reset", 0 0, o000001914b290418;  0 drivers
+v000001914b2e3760_0 .var "v_cnt", 9 0;
+v000001914b2e3300_0 .net "vga_rgb", 11 0, L_000001914b2e3440;  1 drivers
+v000001914b2e2540_0 .net "video_on", 0 0, L_000001914b274c30;  1 drivers
+v000001914b2e2900_0 .var "video_on_delay", 1 0;
+v000001914b2e33a0_0 .net "vsync", 0 0, L_000001914b2e2d60;  1 drivers
+v000001914b2e2cc0_0 .var "vsync_delay", 1 0;
+E_000001914b27c130 .event posedge, v000001914b2e1d20_0;
+E_000001914b27bff0 .event posedge, v000001914b2e34e0_0, v000001914b2e1d20_0;
+L_000001914b2e3120 .part v000001914b2e2ae0_0, 1, 9;
+L_000001914b2e2ea0 .part v000001914b2e3760_0, 1, 9;
+L_000001914b2e1a00 .part L_000001914b2e2ea0, 0, 8;
+L_000001914b2e18c0 .concat [ 8 9 0 0], L_000001914b2e1a00, L_000001914b2e3888;
+L_000001914b2e29a0 .arith/mult 17, L_000001914b2e18c0, L_000001914b2e38d0;
+L_000001914b2e1fa0 .concat [ 9 8 0 0], L_000001914b2e3120, L_000001914b2e3918;
+L_000001914b2e2fe0 .arith/sum 17, L_000001914b2e29a0, L_000001914b2e1fa0;
+L_000001914b2e2c20 .concat [ 10 22 0 0], v000001914b2e2ae0_0, L_000001914b2e3960;
+L_000001914b2e2220 .cmp/gt 32, L_000001914b2e39a8, L_000001914b2e2c20;
+L_000001914b2e1960 .concat [ 10 22 0 0], v000001914b2e3760_0, L_000001914b2e39f0;
+L_000001914b2e1be0 .cmp/gt 32, L_000001914b2e3a38, L_000001914b2e1960;
+L_000001914b2e22c0 .part v000001914b2e2720_0, 1, 1;
+L_000001914b2e2d60 .part v000001914b2e2cc0_0, 1, 1;
+L_000001914b2e27c0 .part v000001914b2e2900_0, 1, 1;
+L_000001914b2e3440 .functor MUXZ 12, L_000001914b2e3a80, o000001914b2902c8, L_000001914b2e27c0, C4<>;
+S_000001914b252bb0 .scope module, "cocotb_iverilog_dump" "cocotb_iverilog_dump" 4 1;
+ .timescale -9 -12;
+S_000001914b252e50 .scope begin, "$unm_blk_6" "$unm_blk_6" 4 2, 4 2 0, S_000001914b252bb0;
+ .timescale -9 -12;
+v000001914b2e2b80_0 .var/str "dumpfile_path";
+    .scope S_000001914b28c8a0;
+T_0 ;
+    %pushi/vec4 0, 0, 10;
+    %store/vec4 v000001914b2e2ae0_0, 0, 10;
+    %pushi/vec4 0, 0, 10;
+    %store/vec4 v000001914b2e3760_0, 0, 10;
+    %end;
+    .thread T_0, $init;
+    .scope S_000001914b28c8a0;
+T_1 ;
+    %wait E_000001914b27bff0;
+    %load/vec4 v000001914b2e34e0_0;
+    %flag_set/vec4 8;
+    %jmp/0xz  T_1.0, 8;
+    %pushi/vec4 0, 0, 10;
+    %assign/vec4 v000001914b2e2ae0_0, 0;
+    %pushi/vec4 0, 0, 10;
+    %assign/vec4 v000001914b2e3760_0, 0;
+    %jmp T_1.1;
+T_1.0 ;
+    %load/vec4 v000001914b2e2ae0_0;
+    %pad/u 32;
+    %cmpi/u 799, 0, 32;
+    %jmp/0xz  T_1.2, 5;
+    %load/vec4 v000001914b2e2ae0_0;
+    %addi 1, 0, 10;
+    %assign/vec4 v000001914b2e2ae0_0, 0;
+    %jmp T_1.3;
+T_1.2 ;
+    %pushi/vec4 0, 0, 10;
+    %assign/vec4 v000001914b2e2ae0_0, 0;
+    %load/vec4 v000001914b2e3760_0;
+    %pad/u 32;
+    %cmpi/u 524, 0, 32;
+    %jmp/0xz  T_1.4, 5;
+    %load/vec4 v000001914b2e3760_0;
+    %addi 1, 0, 10;
+    %assign/vec4 v000001914b2e3760_0, 0;
+    %jmp T_1.5;
+T_1.4 ;
+    %pushi/vec4 0, 0, 10;
+    %assign/vec4 v000001914b2e3760_0, 0;
+T_1.5 ;
+T_1.3 ;
+T_1.1 ;
+    %jmp T_1;
+    .thread T_1;
+    .scope S_000001914b28c8a0;
+T_2 ;
+    %wait E_000001914b27c130;
+    %load/vec4 v000001914b2e2720_0;
+    %parti/s 1, 0, 2;
+    %pushi/vec4 656, 0, 32;
+    %load/vec4 v000001914b2e2ae0_0;
+    %pad/u 32;
+    %cmp/u;
+    %flag_get/vec4 4;
+    %flag_get/vec4 5;
+    %or;
+    %load/vec4 v000001914b2e2ae0_0;
+    %pad/u 32;
+    %cmpi/u 752, 0, 32;
+    %flag_get/vec4 5;
+    %and;
+    %inv;
+    %concat/vec4; draw_concat_vec4
+    %assign/vec4 v000001914b2e2720_0, 0;
+    %load/vec4 v000001914b2e2cc0_0;
+    %parti/s 1, 0, 2;
+    %pushi/vec4 490, 0, 32;
+    %load/vec4 v000001914b2e3760_0;
+    %pad/u 32;
+    %cmp/u;
+    %flag_get/vec4 4;
+    %flag_get/vec4 5;
+    %or;
+    %load/vec4 v000001914b2e3760_0;
+    %pad/u 32;
+    %cmpi/u 492, 0, 32;
+    %flag_get/vec4 5;
+    %and;
+    %inv;
+    %concat/vec4; draw_concat_vec4
+    %assign/vec4 v000001914b2e2cc0_0, 0;
+    %load/vec4 v000001914b2e2900_0;
+    %parti/s 1, 0, 2;
+    %load/vec4 v000001914b2e2540_0;
+    %concat/vec4; draw_concat_vec4
+    %assign/vec4 v000001914b2e2900_0, 0;
+    %jmp T_2;
+    .thread T_2;
+    .scope S_000001914b252bb0;
+T_3 ;
+    %fork t_1, S_000001914b252e50;
+    %jmp t_0;
+    .scope S_000001914b252e50;
+t_1 ;
+    %vpi_func 4 3 "$value$plusargs" 32, "dumpfile_path=%s", v000001914b2e2b80_0 {0 0 0};
+    %cmpi/ne 0, 0, 32;
+    %jmp/0xz  T_3.0, 4;
+    %vpi_call/w 4 4 "$dumpfile", v000001914b2e2b80_0 {0 0 0};
+    %jmp T_3.1;
+T_3.0 ;
+    %vpi_call/w 4 6 "$dumpfile", "D:\134Chula\134hwsyn\134Project_fin\134Real-Time-Video-Capture-FPGA\134real-time-video-capture-fpga.srcs\134sources_1\134test\134sim_build\134vga_controller.fst" {0 0 0};
+T_3.1 ;
+    %vpi_call/w 4 8 "$dumpvars", 32'sb00000000000000000000000000000000, S_000001914b28c8a0 {0 0 0};
+    %end;
+    .scope S_000001914b252bb0;
+t_0 %join;
+    %end;
+    .thread T_3;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "-";
+    "D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\new\vga_controller.v";
+    "D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\sim_build\cocotb_iverilog_dump.v";

@@ -1,0 +1,12 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1778690062" />
+    <testcase name="test_hsync_period" classname="TB_VGA" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\TB_VGA.py" lineno="17" time="0.35825419425964355" sim_time_ns="32040.0" ratio_time="89433.70521094058" />
+    <testcase name="test_vsync_period" classname="TB_VGA" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\TB_VGA.py" lineno="29" time="198.53239345550537" sim_time_ns="16800080.0" ratio_time="84621.3542666285" />
+    <testcase name="test_hsync_pulse_width" classname="TB_VGA" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\TB_VGA.py" lineno="42" time="0.3662393093109131" sim_time_ns="30160.0" ratio_time="82350.52664539662" />
+    <testcase name="test_vsync_pulse_width" classname="TB_VGA" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\TB_VGA.py" lineno="57" time="173.35256934165955" sim_time_ns="15744080.0" ratio_time="90821.1517129007" />
+    <testcase name="test_rgb_zero_during_blanking" classname="TB_VGA" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\TB_VGA.py" lineno="74" time="344.0114178657532" sim_time_ns="16800080.0" ratio_time="48835.82092776948" />
+    <testcase name="test_pixel_doubling" classname="TB_VGA" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\TB_VGA.py" lineno="95" time="0.0048160552978515625" sim_time_ns="160.0" ratio_time="33222.2099009901" />
+    <testcase name="test_sync_active_low" classname="TB_VGA" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\TB_VGA.py" lineno="114" time="0.4256782531738281" sim_time_ns="40080.0" ratio_time="94155.6203568452" />
+  </testsuite>
+</testsuites>

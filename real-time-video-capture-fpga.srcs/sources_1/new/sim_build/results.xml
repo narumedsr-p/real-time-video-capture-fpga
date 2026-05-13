@@ -1,0 +1,9 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1778505310" />
+    <testcase name="test_mode0_passthrough" classname="TB_filter" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sim_1\new\TB_filter.py" lineno="10" time="0.005993366241455078" sim_time_ns="20.0" ratio_time="3337.0228339565597" />
+    <testcase name="test_mode1_grayscale" classname="TB_filter" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sim_1\new\TB_filter.py" lineno="23" time="0.0" sim_time_ns="29.999999999999996" ratio_time="inf" />
+    <testcase name="test_mode2_inversion" classname="TB_filter" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sim_1\new\TB_filter.py" lineno="44" time="0.0010006427764892578" sim_time_ns="29.999999999999993" ratio_time="29980.729092208712" />
+    <testcase name="test_mode3_threshold" classname="TB_filter" file="D:\Chula\hwsyn\Project_fin\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sim_1\new\TB_filter.py" lineno="61" time="0.0009992122650146484" sim_time_ns="40.0" ratio_time="40031.53424003818" />
+  </testsuite>
+</testsuites>

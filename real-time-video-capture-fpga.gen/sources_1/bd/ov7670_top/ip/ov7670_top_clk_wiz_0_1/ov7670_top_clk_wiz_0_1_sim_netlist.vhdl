@@ -2,10 +2,10 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Tue May  5 19:19:53 2026
--- Host        : iHC-ITUHQ5107 running 64-bit major release  (build 9200)
+-- Date        : Tue May 12 13:27:55 2026
+-- Host        : LAPTOP-L8V7HB55 running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode funcsim
---               c:/Users/usEr/Desktop/real-time-video-capture-fpga/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_clk_wiz_0_1/ov7670_top_clk_wiz_0_1_sim_netlist.vhdl
+--               d:/Chula/hwsyn/Project_fin/Real-Time-Video-Capture-FPGA/real-time-video-capture-fpga.gen/sources_1/bd/ov7670_top/ip/ov7670_top_clk_wiz_0_1/ov7670_top_clk_wiz_0_1_sim_netlist.vhdl
 -- Design      : ov7670_top_clk_wiz_0_1
 -- Purpose     : This VHDL netlist is a functional simulation representation of the design and should not be modified or
 --               synthesized. This netlist cannot be used for SDF annotated simulation.
