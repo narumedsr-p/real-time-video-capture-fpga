@@ -8,6 +8,7 @@ from cocotb.clock import Clock
 
 @cocotb.test()
 async def test_ov7670_config_master_reset(dut):
+    ''' TestCase 1: Reset Behavior Test '''
     clock = Clock(dut.clk,10,unit="ns")
 
     cocotb.start_soon(clock.start())
@@ -35,6 +36,7 @@ async def test_ov7670_config_master_reset(dut):
 
 @cocotb.test()
 async def test_ov7670_config_master_reset_async(dut):
+    ''' TestCase 2: Asynchronous Reset Behavior Test '''
     clock = Clock(dut.clk,10,unit="ns")
 
     cocotb.start_soon(clock.start())
@@ -68,6 +70,7 @@ async def test_ov7670_config_master_reset_async(dut):
 
 @cocotb.test()
 async def test_ov7670_config_master_all(dut):
+    ''' TestCase 3: Comprehensive Test '''
     clock = Clock(dut.clk,10,unit="ns")
 
     cocotb.start_soon(clock.start())
@@ -159,6 +162,7 @@ async def test_ov7670_config_master_all(dut):
 
 @cocotb.test()
 async def test_ov7670_config_master_all_sequence(dut):
+    ''' TestCase 4: Comprehensive Test with Sequential ROM Address Reading  '''
     clock = Clock(dut.clk,10,unit="ns")
 
     cocotb.start_soon(clock.start())
