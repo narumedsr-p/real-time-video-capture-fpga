@@ -1,8 +1,8 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1778648534" />
-    <testcase name="sccb_controller_test_reset" classname="sccb_controller_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\sccb_controller_test.py" lineno="17" time="0.018964767456054688" sim_time_ns="1.0" ratio_time="52.729357336819874" />
-    <testcase name="sccb_controller_test_reset_async" classname="sccb_controller_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\sccb_controller_test.py" lineno="30" time="0.0010046958923339844" sim_time_ns="1.0" ratio_time="995.3260560037969" />
-    <testcase name="test_sccb_controller_all" classname="sccb_controller_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\sccb_controller_test.py" lineno="104" time="7.4509992599487305" sim_time_ns="305102.0" ratio_time="40947.796309685764" />
+    <property name="random_seed" value="1778685196" />
+    <testcase name="sccb_controller_test_reset" classname="sccb_controller_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\sccb_controller_test.py" lineno="17" time="0.01800680160522461" sim_time_ns="1.0" ratio_time="55.534570876254534" />
+    <testcase name="sccb_controller_test_reset_async" classname="sccb_controller_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\sccb_controller_test.py" lineno="30" time="0.0010106563568115234" sim_time_ns="1.0" ratio_time="989.4560037744751" />
+    <testcase name="test_sccb_controller_all" classname="sccb_controller_test" file="C:\Users\porsc\HW_Project\Real-Time-Video-Capture-FPGA\real-time-video-capture-fpga.srcs\sources_1\test\sccb_controller_test.py" lineno="104" time="6.911996603012085" sim_time_ns="305102.0" ratio_time="44140.936045460985" />
   </testsuite>
 </testsuites>

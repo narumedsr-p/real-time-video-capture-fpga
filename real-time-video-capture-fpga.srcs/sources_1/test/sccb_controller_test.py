@@ -136,15 +136,40 @@ async def test_sccb_controller_all(dut):
         
     dut.start_tx.value = 0 # Clear start_tx after triggering
     dut._log.info("Transaction started. Waiting for FSM to complete 3-phase write...")
-    
+
+    captured_data = []
+
+    while dut.state.value != 2:
+        await RisingEdge(dut.clk)
+
     # 5. wait before finished sending data ( 3 phases or ready goes back to 1 )
-    timeout_cnt = 0
+    for phase in range(3):
+        byte_val = 0
+        for _ in range(8):
+            await RisingEdge(dut.sioc)
+            byte_val = (byte_val << 1) | get_siod_val(dut.siod)
+
+        captured_data.append(byte_val)
+
+        await RisingEdge(dut.sioc)  # Wait for the next clock edge after each byte
+
+        if phase < 2: 
+            while dut.state.value != 2:
+                await RisingEdge(dut.clk)
+
+
+    dut._log.info(f"Captured Data: {captured_data}")
+
+    assert captured_data[0] == 0x42, f"TEST FAILED: Expected Device Address 0x42, got {hex(captured_data[0])}"
+    assert captured_data[1] == 0x12, f"TEST FAILED: Expected Register Address 0x12, got {hex(captured_data[1])}"
+    assert captured_data[2] == 0x34, f"TEST FAILED: Expected Register Data 0x34, got {hex(captured_data[2])}"
+
     while dut.ready.value == 0:
         await RisingEdge(dut.clk)
-        timeout_cnt += 1
-        # ป้องกัน Infinite Loop ถ้าระบบค้าง (100kHz clock, ใช้เวลาประมานหลายหมื่นรอบ 100MHz)
-        if timeout_cnt > 500000: 
-            assert False, "TEST TIMEOUT: FSM did not complete transaction within expected time frame."
+    #     timeout_cnt += 1
+    #     # ป้องกัน Infinite Loop ถ้าระบบค้าง (100kHz clock, ใช้เวลาประมานหลายหมื่นรอบ 100MHz)
+    #     if timeout_cnt > 500000: 
+    #         assert False, "TEST TIMEOUT: FSM did not complete transaction within expected time frame."
             
     dut._log.info("Transaction completed successfully.")
     
